@@ -3,12 +3,13 @@ module.exports = {
   theme: {
     extend: {
       colors: {
-        primary: '#3B82F6',
+        primary: '#FF4500',
         secondary: '#64748B',
         dark: '#1E293B',
       },
       fontFamily: {
         sans: ['Inter', 'sans-serif'],
+        mono: ['Space Mono', 'monospace'],
       },
     },
   },

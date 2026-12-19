@@ -7,32 +7,32 @@ import Contact from './pages/Contact'
 
 function App() {
   const navLinks = [
-    { name: 'Home', path: '/' },
-    { name: 'About', path: '/about' },
-    { name: 'Projects', path: '/projects' },
-    { name: 'Contact', path: '/contact' },
+    { name: 'HOME', path: '/' },
+    { name: 'ABOUT', path: '/about' },
+    { name: 'PROJECTS', path: '/projects' },
+    { name: 'CONTACT', path: '/contact' },
   ]
 
   return (
     <Router>
-      <div className="min-h-screen bg-gray-50">
-        {/* Navigation */}
-        <nav className="bg-white shadow-sm sticky top-0 z-50">
-          <div className="container mx-auto px-6 py-4">
+      <div className="min-h-screen bg-white text-black">
+        {/* Navigation - Brutalist Border */}
+        <nav className="sticky top-0 z-50 bg-white border-hard">
+          <div className="container mx-auto px-8 py-4">
             <div className="flex justify-between items-center">
-              <div className="text-2xl font-bold text-gray-900">
-                <span className="text-primary">My</span>Portfolio
+              <div className="text-1xl font-bold text-black uppercase tracking-wider">
+                My Portfolio
               </div>
-              <div className="hidden md:flex space-x-8">
+              <div className="hidden md:flex space-x-12">
                 {navLinks.map((link) => (
                   <NavLink
                     key={link.path}
                     to={link.path}
                     className={({ isActive }) =>
-                      `transition-colors duration-200 ${
+                      `font-bold text-xs uppercase tracking-wider transition-all duration-100 ${
                         isActive
-                          ? 'text-primary border-b-2 border-primary'
-                          : 'text-gray-600 hover:text-primary'
+                          ? 'text-orange-600 border-hard border-orange-600'
+                          : 'text-black hover:text-orange-600'
                       }`
                     }
                   >
@@ -48,11 +48,11 @@ function App() {
                       key={link.path}
                       to={link.path}
                       className={({ isActive }) =>
-                        `transition-colors duration-200 ${
-                          isActive ? 'text-primary font-medium' : 'text-gray-600 hover:text-primary'
+                        `font-bold text-xs uppercase tracking-wider transition-all duration-100 ${
+                          isActive ? 'text-orange-600' : 'text-black hover:text-orange-600'
                         }`
-                    }
-                    >
+                      }
+                      >
                       {link.name}
                     </NavLink>
                   ))}
@@ -62,8 +62,8 @@ function App() {
           </div>
         </nav>
 
-        {/* Main content */}
-        <main className="container mx-auto px-6 py-12">
+        {/* Main content - Full bleed */}
+        <main className="container mx-auto px-8 py-16">
           <Routes>
             <Route path="/" element={<Home />} />
             <Route path="/about" element={<About />} />
@@ -73,9 +73,12 @@ function App() {
         </main>
 
         {/* Footer */}
-        <footer className="bg-white border-t border-gray-200 mt-auto">
-          <div className="container mx-auto px-6 py-8 text-center">
-            <p className="text-gray-500">&copy; {new Date().getFullYear()} My Portfolio. All rights reserved.</p>
+        <footer className="bg-white border-hard mt-auto">
+          <div className="container mx-auto px-8 py-6 text-center text-xs uppercase tracking-wider">
+            <span className="text-black">© </span>
+            <span>{new Date().getFullYear()}</span>
+            <span className="mx-2">|</span>
+            <span className="text-black">ALL RIGHTS RESERVED</span>
           </div>
         </footer>
       </div>

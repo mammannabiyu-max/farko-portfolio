@@ -26,44 +26,42 @@ const Contact = () => {
   return (
     <section className="py-16">
       <div className="max-w-4xl mx-auto">
-        {/* Header */}
-        <h2 className="text-4xl font-bold text-gray-900 mb-10 text-center">
-          Get In Touch
+        {/* Header - Brutalist Style */}
+        <h2 className="text-4xl font-black text-black mb-10 text-left uppercase tracking-wider">
+          CONTACT
         </h2>
 
-        {/* Contact Info */}
-        <div className="bg-white rounded-xl shadow-lg p-8 md:p-12 mb-8">
-          <div className="text-center mb-8">
-            <p className="text-lg text-gray-600">
-              Let's build something amazing together! Drop me a message and I'll get back to you as soon as possible.
+        {/* Content Block - No Rounded Corners */}
+        <div className="border-hard bg-white p-12">
+          {/* Contact Info */}
+          <div className="text-center mb-12">
+            <p className="text-base text-gray-700">
+              Let's build something amazing together. Drop me a message and I'll get back to you promptly.
             </p>
           </div>
 
-          {/* Contact Details */}
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
-            <div className="text-center p-4 bg-gray-50 rounded-lg">
-              <div className="text-primary text-2xl mb-2">📧</div>
-              <div className="font-medium text-gray-900">Email</div>
-              <div className="text-sm text-gray-600">hello@example.com</div>
+          {/* Contact Details - Simple List */}
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
+            <div className="text-center">
+              <div className="text-sm uppercase tracking-wider text-gray-600 mb-2">EMAIL</div>
+              <div className="text-sm text-black font-bold break-all">hello@example.com</div>
             </div>
-            <div className="text-center p-4 bg-gray-50 rounded-lg">
-              <div className="text-primary text-2xl mb-2">📱</div>
-              <div className="font-medium text-gray-900">Phone</div>
-              <div className="text-sm text-gray-600">+1 (555) 123-4567</div>
+            <div className="text-center">
+              <div className="text-sm uppercase tracking-wider text-gray-600 mb-2">PHONE</div>
+              <div className="text-sm text-black font-bold">+1 (555) 123-4567</div>
             </div>
-            <div className="text-center p-4 bg-gray-50 rounded-lg">
-              <div className="text-primary text-2xl mb-2">📍</div>
-              <div className="font-medium text-gray-900">Location</div>
-              <div className="text-sm text-gray-600">San Francisco, CA</div>
+            <div className="text-center">
+              <div className="text-sm uppercase tracking-wider text-gray-600 mb-2">LOCATION</div>
+              <div className="text-sm text-black font-bold">San Francisco, CA</div>
             </div>
           </div>
 
-          {/* Contact Form */}
-          <form onSubmit={handleSubmit} className="space-y-6">
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+          {/* Contact Form - Brutalist Inputs */}
+          <form onSubmit={handleSubmit} className="space-y-8">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
               <div>
-                <label htmlFor="name" className="block text-sm font-medium text-gray-700 mb-2">
-                  Name
+                <label htmlFor="name" className="block text-xs uppercase tracking-wider text-gray-600 mb-2">
+                  NAME
                 </label>
                 <input
                   type="text"
@@ -72,13 +70,13 @@ const Contact = () => {
                   value={formData.name}
                   onChange={handleChange}
                   required
-                  className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent transition-colors duration-200"
+                  className="w-full border-hard bg-white px-4 py-3 text-sm font-bold focus:outline-none focus:ring-2 focus:ring-black"
                   placeholder="Your name"
                 />
               </div>
               <div>
-                <label htmlFor="email" className="block text-sm font-medium text-gray-700 mb-2">
-                  Email
+                <label htmlFor="email" className="block text-xs uppercase tracking-wider text-gray-600 mb-2">
+                  EMAIL
                 </label>
                 <input
                   type="email"
@@ -87,15 +85,15 @@ const Contact = () => {
                   value={formData.email}
                   onChange={handleChange}
                   required
-                  className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent transition-colors duration-200"
+                  className="w-full border-hard bg-white px-4 py-3 text-sm font-bold focus:outline-none focus:ring-2 focus:ring-black"
                   placeholder="your@email.com"
                 />
               </div>
             </div>
 
             <div>
-              <label htmlFor="message" className="block text-sm font-medium text-gray-700 mb-2">
-                Message
+              <label htmlFor="message" className="block text-xs uppercase tracking-wider text-gray-600 mb-2">
+                MESSAGE
               </label>
               <textarea
                 id="message"
@@ -104,22 +102,22 @@ const Contact = () => {
                 onChange={handleChange}
                 required
                 rows={6}
-                className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent transition-colors duration-200 resize-y"
+                className="w-full border-hard bg-white px-4 py-3 text-sm font-bold resize-y focus:outline-none focus:ring-2 focus:ring-black"
                 placeholder="Your message..."
               />
             </div>
 
             <button
               type="submit"
-              className="w-full md:w-auto bg-primary text-white px-8 py-3 rounded-lg font-medium hover:bg-blue-700 transition-colors duration-200 focus:ring-2 focus:ring-primary focus:ring-offset-2"
+              className="border-hard text-black font-bold uppercase tracking-wider text-sm py-3 px-12 hover:bg-black hover:text-white transition-all duration-100"
             >
-              Send Message
+              SEND MESSAGE
             </button>
 
-            {/* Success Message */}
+            {/* Success Message - Brutalist Style */}
             {isSubmitted && (
-              <div className="p-4 bg-green-50 text-green-700 rounded-lg text-center">
-                Thank you! Your message has been sent successfully.
+              <div className="border-hard bg-gray-50 p-4 text-center text-sm font-bold uppercase tracking-wider">
+                THANK YOU! MESSAGE SENT.
               </div>
             )}
           </form>

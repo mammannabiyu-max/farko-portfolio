@@ -4,68 +4,44 @@ const About = () => {
   return (
     <section className="py-16">
       <div className="max-w-4xl mx-auto">
-        {/* Header */}
-        <h2 className="text-4xl font-bold text-gray-900 mb-10 text-center">
-          About Me
+        {/* Header - Brutalist Style */}
+        <h2 className="text-4xl font-black text-black mb-10 text-left uppercase tracking-wider">
+          ABOUT
         </h2>
 
-        {/* Content */}
-        <div className="bg-white rounded-xl shadow-lg p-8 md:p-12">
-          {/* Bio Image */}
-          <div className="flex flex-col md:flex-row items-center mb-10">
-            <div className="mb-6 md:mb-0 md:mr-8">
-              <img
-                src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200&h=200&fit=crop&crop=face&auto=format&q=80"
-                alt="Profile"
-                className="w-48 h-48 rounded-full object-cover shadow-md"
-              />
-            </div>
+        {/* Content Block - No Rounded Corners */}
+        <div className="border-hard bg-white p-12">
+          {/* Bio Text - Clean and Direct */}
+          <h3 className="text-2xl font-black text-black mb-6 uppercase tracking-wider">
+            I'M A DEVELOPER.
+          </h3>
+          <p className="text-base text-gray-700 leading-relaxed mb-8">
+            I turn ideas into code. I believe in building software that solves real problems with elegant, clean solutions.
+          </p>
 
-            {/* Bio Text */}
-            <div>
-              <h3 className="text-2xl font-bold text-gray-900 mb-4">
-                I'm a passionate developer
-              </h3>
-              <p className="text-gray-600 leading-relaxed mb-4">
-                I'm a full-stack developer with a background in Computer Science. I love turning ideas into reality through clean, efficient code.
-                When I'm not coding, you can find me hiking, reading tech blogs, or experimenting with new recipes in the kitchen.
-              </p>
-              <p className="text-gray-600 leading-relaxed">
-                My approach is simple: build products that solve real problems with elegant solutions. I believe in the power of good design
-                and thoughtful engineering to create meaningful user experiences.
-              </p>
-            </div>
-          </div>
-
-          {/* Skills */}
-          <div className="mb-10">
-            <h3 className="text-xl font-bold text-gray-900 mb-6">Skills & Expertise</h3>
-            <div className="grid grid-cols-2 md:grid-cols-3 gap-4">
-              {['React', 'TypeScript', 'Node.js', 'Python', 'Tailwind CSS', 'Next.js', 'Vue.js', 'GraphQL', 'MongoDB', 'SQL', 'AWS', 'Docker'].map((skill, index) => (
-                <div key={index} className="bg-gray-50 px-4 py-3 rounded-lg text-center">
-                  <span className="text-gray-800 font-medium">{skill}</span>
+          {/* Skills - Grid Layout */}
+          <div className="mb-12">
+            <h3 className="text-xl font-black text-black mb-6 uppercase tracking-wider">SKILLS</h3>
+            <div className="grid grid-cols-3 gap-4">
+              {['React', 'TypeScript', 'Node.js', 'Python', 'Tailwind', 'Vite', 'Git', 'SQL'].map((skill, index) => (
+                <div key={index} className="border-hard bg-gray-50 px-4 py-3 text-center text-sm font-bold">
+                  {skill}
                 </div>
               ))}
             </div>
           </div>
 
-          {/* Education & Experience */}
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-            {/* Education */}
-            <div>
-              <h3 className="text-xl font-bold text-gray-900 mb-4">Education</h3>
-              <div className="border-l-4 border-primary pl-4">
-                <h4 className="text-lg font-medium text-gray-900">Bachelor of Science in Computer Science</h4>
-                <p className="text-gray-600 text-sm">University of Technology, 2018-2022</p>
+          {/* Experience Timeline - Brutalist List */}
+          <div>
+            <h3 className="text-xl font-black text-black mb-6 uppercase tracking-wider">EXPERIENCE</h3>
+            <div className="space-y-6">
+              <div>
+                <div className="text-sm uppercase tracking-wider text-gray-600 mb-1">SENIOR DEVELOPER</div>
+                <div className="text-sm text-gray-700">Tech Company Inc. | 2022 - Present</div>
               </div>
-            </div>
-
-            {/* Experience */}
-            <div>
-              <h3 className="text-xl font-bold text-gray-900 mb-4">Experience</h3>
-              <div className="border-l-4 border-primary pl-4">
-                <h4 className="text-lg font-medium text-gray-900">Senior Developer</h4>
-                <p className="text-gray-600 text-sm">Tech Company Inc., 2022-Present</p>
+              <div>
+                <div className="text-sm uppercase tracking-wider text-gray-600 mb-1">SOFTWARE ENGINEER</div>
+                <div className="text-sm text-gray-700">Startup Labs | 2020 - 2022</div>
               </div>
             </div>
           </div>

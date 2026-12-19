@@ -2,13 +2,41 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Custom styles */
-body {
-  font-family: 'Inter', sans-serif;
-  background-color: #f8fafc;
+/* Brutalist Design System */
+:root {
+  --bg-primary: #FFFFFF;
+  --text-primary: #000000;
+  --accent-primary: #FF4500;
+  --border-primary: 1px solid #000000;
 }
 
-/* Smooth scrolling */
-html {
-  scroll-behavior: smooth;
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: 'Space Mono', monospace;
+}
+
+h1, h2, h3, h4 {
+  font-family: 'Inter', sans-serif;
+  font-weight: 900;
+  text-transform: uppercase;
+}
+
+/* Hard Edges */
+* {
+  border-radius: 0 !important;
+}
+
+.border-hard {
+  border: var(--border-primary);
+}
+
+.text-primary {
+  color: var(--accent-primary);
+}
+.bg-primary {
+  background-color: var(--accent-primary);
+}
+.border-primary {
+  border-color: var(--accent-primary);
 }

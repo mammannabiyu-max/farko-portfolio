@@ -4,8 +4,8 @@ const Projects = () => {
   const projects = [
     {
       id: 1,
-      title: 'E-Commerce Platform',
-      description: 'A full-stack e-commerce solution with modern React frontend and Node.js backend. Features include product management, shopping cart, and secure checkout.',
+      title: 'E-COMMERCE PLATFORM',
+      description: 'Full-stack e-commerce platform with React frontend, Node.js backend, and secure checkout.',
       image: 'https://images.unsplash.com/course50/w=600&h=400&fit=crop&auto=format&q=80',
       tech: ['React', 'Node.js', 'MongoDB', 'Payment API'],
       demo: '#',
@@ -13,19 +13,19 @@ const Projects = () => {
     },
     {
       id: 2,
-      title: 'Task Management App',
-      description: 'A collaborative task management tool with real-time updates, drag-and-drop functionality, and team collaboration features built with Vue.js.',
+      title: 'TASK MANAGEMENT APP',
+      description: 'Collaborative task manager with real-time updates, drag-and-drop, and team features built with Vue.js.',
       image: 'https://images.unsplash.com/course51/w=600&h=400&fit=crop&auto=format&q=80',
-      tech: ['Vue.js', 'Firebase', 'Tailwind CSS', 'Vue Draggable'],
+      tech: ['Vue.js', 'Firebase', 'Tailwind', 'Vue Draggable'],
       demo: '#',
       code: '#',
     },
     {
       id: 3,
-      title: 'Weather Dashboard',
-      description: 'Interactive weather dashboard that aggregates data from multiple APIs, providing detailed forecasts, maps, and weather alerts in a clean UI.',
+      title: 'WEATHER DASHBOARD',
+      description: 'Interactive weather dashboard aggregating data from multiple APIs with maps and forecasts.',
       image: 'https://images.unsplash.com/course52/w=600&h=400&fit=crop&auto=format&q=80',
-      tech: ['React', 'OpenWeather API', 'Mapbox', 'Chart.js'],
+      tech: ['React', 'OpenWeather', 'Mapbox', 'Chart.js'],
       demo: '#',
       code: '#',
     },
@@ -34,46 +34,46 @@ const Projects = () => {
   return (
     <section className="py-16">
       <div className="max-w-4xl mx-auto">
-        {/* Header */}
-        <h2 className="text-4xl font-bold text-gray-900 mb-10 text-center">
-          My Projects
+        {/* Header - Brutalist Style */}
+        <h2 className="text-4xl font-black text-black mb-10 text-left uppercase tracking-wider">
+          PROJECTS
         </h2>
 
-        {/* Projects Grid */}
+        {/* Projects Grid - Hard Edges */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {projects.map((project) => (
-            <div key={project.id} className="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-200">
+            <div key={project.id} className="border-hard bg-white overflow-hidden hover:shadow-none transition-all duration-100">
               <img
                 src={project.image}
                 alt={project.title}
                 className="w-full h-48 object-cover"
               />
               <div className="p-6">
-                <h3 className="text-xl font-bold text-gray-900 mb-3">{project.title}</h3>
-                <p className="text-gray-600 text-sm mb-4 line-clamp-3">{project.description}</p>
+                <h3 className="text-xl font-black text-black mb-3 uppercase tracking-wider">{project.title}</h3>
+                <p className="text-sm text-gray-700 mb-4 leading-relaxed">{project.description}</p>
 
-                {/* Tech Stack */}
+                {/* Tech Stack - Hard Boxes */}
                 <div className="flex flex-wrap gap-2 mb-6">
                   {project.tech.map((tech, index) => (
-                    <span key={index} className="text-xs bg-gray-100 text-gray-700 px-2 py-1 rounded">
+                    <span key={index} className="text-xs border-hard bg-gray-50 px-2 py-1 font-bold uppercase tracking-wider">
                       {tech}
                     </span>
                   ))}
                 </div>
 
-                {/* Actions */}
+                {/* Actions - Brutalist Links */}
                 <div className="flex gap-3">
                   <a
                     href={project.demo}
-                    className="flex-1 text-center text-sm font-medium text-primary hover:underline bg-primary/5 px-3 py-2 rounded-lg"
+                    className="flex-1 text-center text-sm font-bold text-black border-hard py-2 px-3 hover:bg-black hover:text-white transition-all duration-100 uppercase tracking-wider"
                   >
-                    Live Demo
+                    LIVE DEMO
                   </a>
                   <a
                     href={project.code}
-                    className="flex-1 text-center text-sm font-medium text-gray-700 hover:underline border border-gray-300 px-3 py-2 rounded-lg"
+                    className="flex-1 text-center text-sm font-bold text-black border-hard py-2 px-3 hover:bg-black hover:text-white transition-all duration-100 uppercase tracking-wider"
                   >
-                    Source Code
+                    CODE
                   </a>
                 </div>
               </div>
